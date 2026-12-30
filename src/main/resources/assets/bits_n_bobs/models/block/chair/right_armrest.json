@@ -24,7 +24,6 @@
 		{
 			"name": "armrests",
 			"origin": [-0.5, 9.5, 9.5],
-			"scope": 0,
 			"color": 0,
 			"children": [0]
 		}
