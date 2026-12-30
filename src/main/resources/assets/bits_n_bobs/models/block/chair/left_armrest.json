@@ -8,7 +8,7 @@
 	"elements": [
 		{
 			"from": [13, 7, 4],
-			"to": [17.995, 12, 15],
+			"to": [17.995, 12, 14.995],
 			"rotation": {"angle": -45, "axis": "z", "origin": [15.4975, 9.5, 9.5]},
 			"faces": {
 				"north": {"uv": [13.5, 8.5, 11, 11], "texture": "#2"},
@@ -25,8 +25,6 @@
 			"name": "armrests",
 			"origin": [-0.5, 9.5, 9.5],
 			"color": 0,
-			"stepParentName": "",
-			"backdrop": false,
 			"children": [0]
 		}
 	]
