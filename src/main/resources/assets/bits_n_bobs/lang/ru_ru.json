@@ -214,7 +214,7 @@
   "message.bits_n_bobs.cogwheel_chain.chain_addition_aborted.out_of_bounds": "Слишком далеко...",
   "message.bits_n_bobs.cogwheel_chain.chain_addition_aborted.pathfinding_failed": "Не найдено возможного пути между сцепляемыми шестернями (попробуйте с большим количеством шестерней)",
   "message.bits_n_bobs.cogwheel_chain.chain_addition_aborted.pathfinding_failed_at_node": "Не найдено возможного пути между сцепляемыми шестернями (попробуйте с большим количеством шестерней)",
-  "tab.bits_n_bobs.base": "Bits 'n' Bobs",
+  "tab.bits_n_bobs.base": "Битс 'н' Бобс",
   "tab.bits_n_bobs.deco": "Bits 'n' Bobs: Строительные блоки",
   "tooltip.bits_n_bobs.chain_drive_partial_edit_hint": "Выберите расположение и вставьте шестерню в цепной привод",
   "tooltip.bits_n_bobs.chain_drive_placing_hint": "Выберите шестерни в замкнутой последовательности для создания цепного привода",
@@ -230,5 +230,17 @@
   "tooltip.bits_n_bobs.flywheel_bearing.flywheel_stats": "Статистика маховика:",
   "tooltip.bits_n_bobs.flywheel_bearing.full": "(заряжен)",
   "tooltip.bits_n_bobs.flywheel_bearing.kinetic_transfer": "Выделение кинетической энергии:",
-  "tooltip.bits_n_bobs.flywheel_bearing.stored_stress": "Накопленная кинетическая энергия:"
+  "tooltip.bits_n_bobs.flywheel_bearing.stored_stress": "Накопленная кинетическая энергия:",
+  "block.bits_n_bobs.industrial_truss.tooltip.summary": "Может использоваться для входа труб и валов .",
+  "message.bits_n_bobs.cogwheel_chain.chain_addition_aborted.invalid_cogwheel_type.cogwheel_chain_type.bits_n_bobs.chain": "Цепные зубчатые приводы не могут быть размещены на этом зубчатом колесе!",
+  "block.bits_n_bobs.industrial_truss": "Металлическая ферма",
+  "create.gui.assembly.exception.bits_n_bobs.no_chain_to_attach_to": "Никакой цепи зубчатых колес в диапазоне, чтобы прикрепиться к!",
+  "block.bits_n_bobs.industrial_truss_shaft": "Промышленный трусовый вал",
+  "bits_n_bobs.ponder.foreign_label": "Битс и Бобс",
+  "message.bits_n_bobs.cogwheel_chain.chain_addition_aborted.invalid_cogwheel_type.cogwheel_chain_type.bits_n_bobs.rope": "Веревочные зубчатые приводы должны быть размещены на фланцевом зубчатом колесе!",
+  "message.bits_n_bobs.cogwheel_chain.chain_addition_aborted.not_enough_material": "Не хватает материалов для завершения цепочки!",
+  "message.bits_n_bobs.cogwheel_chain.chain_addition_aborted.invalid_cogwheel_type.cogwheel_chain_type.bits_n_bobs.belt": "Поясные зубчатые приводы должны быть размещены на фланцевом зубчатом колесе!",
+  "tooltip.bits_n_bobs.suppressed_cogwheel": "Это деревянное зубчатое колесо скрывается из-за конфигурации Bits 'n' Bobs.",
+  "block.bits_n_bobs.industrial_truss_pipe": "Металлическая труба Truss",
+  "message.bits_n_bobs.cogwheel_chain.chain_addition_aborted.out_of_node_count": "Цепь зубчатых колес превышает максимальное количество узлов!"
 }
